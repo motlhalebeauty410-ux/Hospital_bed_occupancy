@@ -1,0 +1,16 @@
+# Hospital Bed Occupancy Dashboard
+
+This is a Shiny app that forecasts hospital bed occupancy for multiple departments using Prophet. 
+
+#Features
+- Interactive plots of actual and forecasted bed occupancy
+- Forecast horizon selection
+- Date range filter
+- Multi-department comparison
+- Hover tooltips
+- KPIs and hospital image
+
+# How to Run
+1. Install required R packages: shiny, ggplot2, plotly, prophet, dplyr, lubridate
+2. Place `hospital.jpg` in the `www` folder
+3. Open `app.R` in RStudio and click *Run App*
